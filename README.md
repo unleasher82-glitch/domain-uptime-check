@@ -4,7 +4,7 @@ An Android app that shows whether your websites and subdomains are up, for examp
 
 ## Download
 
-**[⬇ Download the latest APK](https://github.com/unleasher82-glitch/domain-uptime-check/releases/latest/download/domain-uptime-check.apk)** (Android 8.0 or newer, about 12 MB)
+**[⬇ Download version 1.2](https://github.com/unleasher82-glitch/domain-uptime-check/releases/latest/download/domain-uptime-check.apk)** (Android 8.0 or newer, about 12 MB)
 
 1. Open the link on your Android phone.
 2. Open the downloaded file. If Android asks, allow installs from your browser.
