@@ -12,6 +12,12 @@ An Android app that shows whether your websites and subdomains are up, for examp
 
 To update, download the latest version and install it over the old one. Your host list is kept.
 
+### iPhone
+
+An iPhone version is on the way, but there's nothing to download yet. iPhones only install apps from
+the App Store or Apple's TestFlight beta service, not from a download link like the Android file above.
+A TestFlight link will be added here when it's ready.
+
 ## What it does
 
 - Checks each host over HTTPS and shows its status, response time, or why it's down
